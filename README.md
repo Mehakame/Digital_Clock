@@ -70,7 +70,8 @@ setInterval(updateClock, 1000);
 Add a screenshot of your project here:
 
 ```markdown
-![Digital Clock Screenshot](screenshot.png)
+![Digital Clock Screenshot](Screenshot 2026-07-25 124207.png
+)
 ```
 
 ## 💻 Technologies Used
