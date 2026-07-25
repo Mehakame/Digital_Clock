@@ -66,7 +66,7 @@ setInterval(updateClock, 1000);
 ```
 ## 📸 Screenshot
 
-![Digital_Clock](Screenshot 2026-07-25 124207.png)
+![Screenshot](https://github.com/Mehakame/Digital_Clock/blob/main/Screenshot%202026-07-25%20124207.png)
 
 
 ## 💻 Technologies Used
