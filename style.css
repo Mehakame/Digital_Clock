@@ -1,0 +1,23 @@
+body{
+    margin:0;
+    padding:0;
+    background-image: url(wallpaper.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#clock {
+    font-size: 6.511em;
+    color: #333;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height:100vh;
+    font-weight: bold;
+    font-family: monospace;
+    color:white;
+    backdrop-filter: blur(5px);
+    ;
+}
