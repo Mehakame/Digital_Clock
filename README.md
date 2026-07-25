@@ -65,14 +65,7 @@ The application uses `setInterval()` to call `updateClock()` every `1000` millis
 setInterval(updateClock, 1000);
 ```
 
-## 📸 Preview
 
-Add a screenshot of your project here:
-
-```markdown
-![Digital Clock Screenshot](Screenshot 2026-07-25 124207.png
-)
-```
 
 ## 💻 Technologies Used
 
