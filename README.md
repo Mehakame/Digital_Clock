@@ -64,7 +64,9 @@ The application uses `setInterval()` to call `updateClock()` every `1000` millis
 ```javascript
 setInterval(updateClock, 1000);
 ```
+## 📸 Screenshot
 
+![Digital_Clock](Screenshot 2026-07-25 124207.png)
 
 
 ## 💻 Technologies Used
